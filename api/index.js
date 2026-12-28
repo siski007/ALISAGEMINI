@@ -220,7 +220,7 @@ export default async function handler(req, res) {
 
   try {
     let searchContext = "";
-   if (false)
+   if (false){
       // Search has a very short budget because Alice expects a response within 4.5 seconds.
       searchContext = await searchWeb(text, Math.min(SERPER_TIMEOUT_MS, Math.max(0, remainingMs() - 2600)));
     }
